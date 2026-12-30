@@ -1,0 +1,16 @@
+# Environment variables (ignore secrets, allow template)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
